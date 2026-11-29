@@ -250,5 +250,7 @@ Staff: session-facing appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
